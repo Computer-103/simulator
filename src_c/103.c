@@ -210,7 +210,7 @@ void run_machine() {
 }
 
 void do_input(int input_once) {
-    char ch;
+    int ch;
     while ((ch = fgetc(input_file)) != EOF) {
         if (ch == SPACE) {
             // nothing to do
